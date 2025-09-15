@@ -1,0 +1,887 @@
+/* Owner Header Styles */
+.owner-header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+
+.owner-background-header {
+    background-color: bisque;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.owner-header-logo a {
+    display: flex;
+    align-items: center;
+}
+
+.owner-header-logo img {
+    width: 100px;
+    height: 100px;
+}
+
+.owner-header-logo .owner-title {
+    margin-left: 10px;
+    color: brown;
+}
+
+.owner-navbar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    position: relative;
+}
+
+/* Owner Desktop navbar */
+.owner-navbar-desktop {
+    display: block;
+}
+
+.owner-navbar-desktop ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.owner-navbar-desktop ul li a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    font-size: 24px;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.owner-navbar-desktop ul li a:hover {
+    color: rgb(209, 15, 15);
+}
+
+.owner-navbar-desktop ul li a::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    top: 50px;
+    background-color: rgb(209, 15, 15);
+    height: 2px;
+    visibility: hidden;
+    transform: scaleX(0);
+    transition: all 0.3s ease-in-out 0s;
+}
+
+.owner-navbar-desktop ul li a:hover::before {
+    visibility: visible;
+    transform: scaleX(1);
+}
+
+/* Owner User section */
+.owner-user-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.owner-user-info .owner-info {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(214, 156, 10);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.owner-user-info .owner-info i {
+    color: rgb(209, 15, 15);
+}
+
+/* Owner Logout button */
+.owner-logout-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: rgb(209, 15, 15);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.owner-logout-btn:hover {
+    background: rgb(185, 13, 13);
+    transform: translateY(-1px);
+}
+
+.owner-logout-text {
+    display: inline;
+}
+
+/* Owner Mobile navbar */
+.owner-navbar-mobile {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: rgba(255, 245, 230, 0.98);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+    z-index: 1000;
+}
+
+.owner-navbar-mobile.owner-open {
+    max-height: 500px;
+    overflow: visible;
+}
+
+.owner-navbar-mobile ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.owner-navbar-mobile ul li {
+    width: 100%;
+    border-bottom: 1px solid #eee;
+}
+
+.owner-navbar-mobile ul li:last-child {
+    border-bottom: none;
+}
+
+.owner-navbar-mobile ul li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 24px;
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.owner-navbar-mobile ul li a:hover {
+    background: #ffe4c4;
+    color: rgb(209, 15, 15);
+}
+
+.owner-navbar-mobile ul li a i {
+    width: 20px;
+    color: rgb(209, 15, 15);
+}
+
+/* Owner Mobile logout */
+.owner-mobile-logout {
+    background: #f8f9fa;
+}
+
+.owner-mobile-logout-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 24px;
+    background: none;
+    border: none;
+    color: rgb(209, 15, 15);
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.owner-mobile-logout-btn:hover {
+    background: #ffe4c4;
+}
+
+.owner-mobile-logout-btn i {
+    width: 20px;
+}
+
+/* Owner Toggle button */
+.owner-navbar-toggle {
+    display: none;
+    width: 40px;
+    height: 32px;
+    background: transparent;
+    border: none;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.owner-navbar-toggle .owner-bar {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: #333;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.owner-navbar-toggle.owner-active .owner-bar:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+
+.owner-navbar-toggle.owner-active .owner-bar:nth-child(2) {
+    opacity: 0;
+}
+
+.owner-navbar-toggle.owner-active .owner-bar:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Owner Logout Modal */
+.owner-logout-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.owner-logout-modal {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.owner-logout-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.owner-logout-modal-header h3 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 1.3rem;
+}
+
+.owner-modal-close-btn {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    color: #95a5a6;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: color 0.3s ease;
+}
+
+.owner-modal-close-btn:hover {
+    color: #e74c3c;
+}
+
+.owner-logout-modal-body {
+    padding: 30px 25px;
+    text-align: center;
+}
+
+.owner-logout-icon {
+    font-size: 3rem;
+    color: rgb(209, 15, 15);
+    margin-bottom: 20px;
+}
+
+.owner-logout-modal-body p {
+    margin: 0 0 10px 0;
+    font-size: 1.1rem;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.owner-logout-modal-body small {
+    color: #7f8c8d;
+}
+
+.owner-logout-modal-actions {
+    display: flex;
+    gap: 12px;
+    padding: 20px 25px;
+    background: #f8f9fa;
+}
+
+.owner-btn-cancel,
+.owner-btn-logout {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.owner-btn-cancel {
+    background: #95a5a6;
+    color: white;
+}
+
+.owner-btn-cancel:hover {
+    background: #7f8c8d;
+}
+
+.owner-btn-logout {
+    background: rgb(209, 15, 15);
+    color: white;
+}
+
+.owner-btn-logout:hover {
+    background: rgb(185, 13, 13);
+}
+
+/* RESPONSIVE DESIGN - Desktop to Mobile */
+
+/* Extra Large Desktop: 1200px và trên */
+@media (min-width: 1200px) {
+    
+    .owner-header-logo img {
+        width: 110px;
+        height: 110px;
+    }
+    
+    .owner-header-logo .owner-title {
+        font-size: 28px;
+    }
+    
+    .owner-navbar-desktop ul li a {
+        font-size: 26px;
+        margin: 0 15px;
+    }
+    
+    .owner-user-info .owner-info {
+        font-size: 22px;
+    }
+}
+
+/* Large Desktop: 1024px - 1199px */
+@media (max-width: 1199px) and (min-width: 1024px) {
+    body {
+        padding-top: 110px;
+    }
+    
+    .owner-header-logo img {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .owner-header-logo .owner-title {
+        font-size: 24px;
+    }
+    
+    .owner-navbar-desktop ul li a {
+        font-size: 24px;
+        margin: 0 12px;
+    }
+    
+    .owner-user-info .owner-info {
+        font-size: 20px;
+    }
+}
+
+/* Tablet Landscape: 992px - 1023px */
+@media (max-width: 1023px) and (min-width: 992px) {
+    body {
+        padding-top: 105px;
+    }
+    
+    .owner-header-logo img {
+        width: 95px;
+        height: 95px;
+    }
+    
+    .owner-header-logo .owner-title {
+        font-size: 22px;
+    }
+    
+    .owner-navbar-desktop ul li a {
+        font-size: 22px;
+        margin: 0 10px;
+    }
+    
+    .owner-user-info .owner-info {
+        font-size: 19px;
+    }
+}
+
+/* Tablet Portrait: 768px - 991px */
+@media (max-width: 991px) and (min-width: 768px) {
+    body {
+        padding-top: 100px;
+    }
+    
+    .owner-navbar-desktop {
+        display: none;
+    }
+    
+    .owner-navbar-mobile {
+        display: block;
+    }
+    
+    .owner-navbar-toggle {
+        display: flex;
+    }
+    
+    .owner-header {
+        flex-wrap: wrap;
+        padding: 10px 0;
+        justify-content: space-between;
+    }
+    
+    .owner-header-logo img {
+        width: 90px;
+        height: 90px;
+    }
+    
+    .owner-header-logo .owner-title {
+        font-size: 20px;
+    }
+    
+    .owner-navbar-header {
+        width: auto;
+        gap: 15px;
+    }
+    
+    .owner-user-section {
+        gap: 12px;
+    }
+    
+    .owner-user-info .owner-info {
+        font-size: 18px;
+    }
+    
+    .owner-logout-btn .owner-logout-text {
+        display: none;
+    }
+    
+    .owner-logout-btn {
+        padding: 8px;
+        min-width: 40px;
+    }
+    
+    .owner-navbar-mobile ul li a {
+        font-size: 18px;
+        padding: 16px 24px;
+    }
+    
+    .owner-mobile-logout-btn {
+        font-size: 18px;
+        padding: 16px 24px;
+    }
+}
+
+/* Mobile Large: 576px - 767px */
+@media (max-width: 767px) and (min-width: 576px) {
+    body {
+        padding-top: 90px;
+    }
+    
+    .owner-navbar-desktop {
+        display: none;
+    }
+    
+    .owner-navbar-mobile {
+        display: block;
+    }
+    
+    .owner-navbar-toggle {
+        display: flex;
+        width: 38px;
+        height: 30px;
+    }
+    
+    .owner-header {
+        justify-content: space-between;
+        gap: 10px;
+        padding: 8px 0;
+    }
+    
+    .owner-header-logo img {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .owner-header-logo .owner-title {
+        font-size: 18px;
+    }
+    
+    .owner-user-info .owner-info {
+        font-size: 16px;
+    }
+    
+    .owner-user-section {
+        gap: 10px;
+    }
+    
+    .owner-logout-btn {
+        padding: 8px;
+        min-width: 38px;
+        font-size: 13px;
+    }
+    
+    .owner-navbar-mobile ul li a {
+        font-size: 16px;
+        padding: 14px 20px;
+    }
+    
+    .owner-mobile-logout-btn {
+        font-size: 16px;
+        padding: 14px 20px;
+    }
+}
+
+/* Mobile Medium: 480px - 575px */
+@media (max-width: 575px) and (min-width: 480px) {
+    body {
+        padding-top: 80px;
+    }
+    
+    .owner-navbar-desktop {
+        display: none;
+    }
+    
+    .owner-navbar-mobile {
+        display: block;
+    }
+    
+    .owner-navbar-toggle {
+        display: flex;
+        width: 36px;
+        height: 28px;
+    }
+    
+    .owner-header {
+        justify-content: space-between;
+        gap: 8px;
+        padding: 6px 0;
+    }
+    
+    .owner-header-logo img {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .owner-header-logo .owner-title {
+        font-size: 16px;
+    }
+    
+    .owner-user-info .owner-info {
+        font-size: 15px;
+    }
+    
+    .owner-user-section {
+        gap: 8px;
+    }
+    
+    .owner-logout-btn {
+        padding: 6px;
+        min-width: 36px;
+        font-size: 12px;
+    }
+    
+    .owner-navbar-mobile ul li a {
+        font-size: 15px;
+        padding: 12px 16px;
+    }
+    
+    .owner-mobile-logout-btn {
+        font-size: 15px;
+        padding: 12px 16px;
+    }
+    
+    .owner-logout-modal {
+        margin: 10px;
+    }
+    
+    .owner-logout-modal-actions {
+        flex-direction: column;
+    }
+}
+
+/* Mobile Small: 414px - 479px */
+@media (max-width: 479px) and (min-width: 414px) {
+    body {
+        padding-top: 75px;
+    }
+    
+    .owner-navbar-desktop {
+        display: none;
+    }
+    
+    .owner-navbar-mobile {
+        display: block;
+    }
+    
+    .owner-navbar-toggle {
+        display: flex;
+        width: 32px;
+        height: 26px;
+    }
+    
+    .owner-header {
+        justify-content: space-between;
+        gap: 6px;
+        padding: 5px 0;
+    }
+    
+    .owner-header-logo img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .owner-header-logo .owner-title {
+        font-size: 14px;
+    }
+    
+    .owner-user-info .owner-info {
+        font-size: 14px;
+    }
+    
+    .owner-user-section {
+        gap: 6px;
+    }
+    
+    .owner-logout-btn {
+        padding: 5px;
+        min-width: 32px;
+        font-size: 11px;
+    }
+    
+    .owner-navbar-mobile ul li a {
+        font-size: 14px;
+        padding: 10px 14px;
+        gap: 8px;
+    }
+    
+    .owner-mobile-logout-btn {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+    
+    .owner-logout-modal {
+        margin: 8px;
+    }
+    
+    .owner-logout-modal-actions {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+/* Mobile Extra Small: 375px - 413px */
+@media (max-width: 413px) and (min-width: 375px) {
+    body {
+        padding-top: 70px;
+    }
+    
+    .owner-navbar-desktop {
+        display: none;
+    }
+    
+    .owner-navbar-mobile {
+        display: block;
+    }
+    
+    .owner-navbar-toggle {
+        display: flex;
+        width: 30px;
+        height: 24px;
+    }
+    
+    .owner-header {
+        justify-content: space-between;
+        gap: 4px;
+        padding: 4px 0;
+    }
+    
+    .owner-header-logo img {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .owner-header-logo .owner-title {
+        font-size: 13px;
+    }
+    
+    .owner-user-info .owner-info {
+        font-size: 13px;
+    }
+    
+    .owner-user-section {
+        gap: 5px;
+    }
+    
+    .owner-logout-btn {
+        padding: 4px;
+        min-width: 30px;
+        font-size: 10px;
+    }
+    
+    .owner-navbar-mobile ul li a {
+        font-size: 13px;
+        padding: 9px 12px;
+        gap: 6px;
+    }
+    
+    .owner-mobile-logout-btn {
+        font-size: 13px;
+        padding: 9px 12px;
+    }
+    
+    .owner-logout-modal {
+        margin: 6px;
+    }
+    
+    .owner-logout-modal-header {
+        padding: 15px 20px;
+    }
+    
+    .owner-logout-modal-body {
+        padding: 20px 15px;
+    }
+    
+    .owner-logout-modal-actions {
+        flex-direction: column;
+        gap: 6px;
+        padding: 15px 20px;
+    }
+}
+
+/* Mobile Ultra Small: 360px - 374px */
+@media (max-width: 374px) and (min-width: 360px) {
+    body {
+        padding-top: 65px;
+    }
+    
+    .owner-navbar-desktop {
+        display: none;
+    }
+    
+    .owner-navbar-mobile {
+        display: block;
+    }
+    
+    .owner-navbar-toggle {
+        display: flex;
+        width: 28px;
+        height: 22px;
+    }
+    
+    .owner-header {
+        justify-content: space-between;
+        gap: 3px;
+        padding: 3px 0;
+    }
+    
+    .owner-header-logo img {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .owner-header-logo .owner-title {
+        font-size: 12px;
+    }
+    
+    .owner-user-info .owner-info {
+        font-size: 12px;
+    }
+    
+    .owner-user-section {
+        gap: 4px;
+    }
+    
+    .owner-logout-btn {
+        padding: 3px;
+        min-width: 28px;
+        font-size: 9px;
+    }
+    
+    .owner-navbar-mobile ul li a {
+        font-size: 12px;
+        padding: 8px 10px;
+        gap: 5px;
+    }
+    
+    .owner-mobile-logout-btn {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+    
+    .owner-logout-modal {
+        margin: 5px;
+    }
+    
+    .owner-logout-modal-header {
+        padding: 12px 15px;
+    }
+    
+    .owner-logout-modal-header h3 {
+        font-size: 1.1rem;
+    }
+    
+    .owner-logout-modal-body {
+        padding: 15px 10px;
+    }
+    
+    .owner-logout-icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+    
+    .owner-logout-modal-body p {
+        font-size: 1rem;
+    }
+    
+    .owner-logout-modal-actions {
+        flex-direction: column;
+        gap: 5px;
+        padding: 12px 15px;
+    }
+    
+    .owner-btn-cancel,
+    .owner-btn-logout {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+}

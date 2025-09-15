@@ -1,0 +1,101 @@
+[
+    {
+        "id": 1,
+        "name": "Happy Paws Shelter",
+        "location": "Hanoi",
+        "contact": "shelter@example.com",
+        "images" : "/images/eme_1.jpg",
+        "pets": [
+            {
+                "name": "Lucky",
+                "type": "dog",
+                "age": 1,
+                "breed": "Shiba Inu",
+                "image": "/images/Shiba.jpg"
+            },
+            {
+                "name": "Snow",
+                "type": "cat",
+                "age": 2,
+                "breed": "Siamese",
+                "image": "/images/Siamese.jpg"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Green Hope Shelter",
+        "location": "Da Nang",
+        "contact": "greenhope@example.com",
+        "images" : "/images/eme_2.jpg",
+        "pets": [
+            {
+                "name": "Buddy",
+                "type": "dog",
+                "age": 3,
+                "breed": "Golden Retriever",
+                "image": "/images/Golden.jpg"
+            },
+            {
+                "name": "Coco",
+                "type": "cat",
+                "age": 1,
+                "breed": "Ragdoll",
+                "image": "/images/Ragdoll.jpg"
+            },
+            {
+                "name": "Fluto",
+                "type": "dog",
+                "age": 4,
+                "breed": "Phu Quoc Ridgeback",
+                "image": "/images/phuquoc.jpg"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Forever Friends Shelter",
+        "location": "Ho Chi Minh City",
+        "contact": "foreverfriends@example.com",
+        "images" : "/images/eme_1.jpg",
+        "pets": [
+            {
+                "name": "Max",
+                "type": "dog",
+                "age": 4,
+                "breed": "BullDog",
+                "image": "/images/BullDog.jpg"
+            },
+            {
+                "name": "Luna",
+                "type": "cat",
+                "age": 2,
+                "breed": "Maine Coon",
+                "image": "/images/Maine.jpg"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Lovely Paws Shelter",
+        "location": "Ho Chi Minh City",
+        "contact": "foreverfriends@example.com",
+        "images" : "/images/eme_1.jpg",
+        "pets": [
+            {
+                "name": "Max",
+                "type": "dog",
+                "age": 4,
+                "breed": "German Shepherd",
+                "image": "/images/German.jpg"
+            },
+            {
+                "name": "Luna",
+                "type": "cat",
+                "age": 2,
+                "breed": "Persian",
+                "image": "/images/Persian.jpg"
+            }
+        ]
+    }
+]

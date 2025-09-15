@@ -1,0 +1,190 @@
+[
+    {
+        "id": 1,
+        "name" : "Royal Canin Adult Dog Food",
+        "category" : "food",
+        "price" : 10.99,
+        "stock" : 12,
+        "description" : "Nutritious food for adult dogs.",
+        "images": "/images/Royal.png"
+    },
+    {
+        "id": 2,
+        "name" : "Cat Scratching Post",
+        "category" : "toys",
+        "price" : 25.99,
+        "stock" : 7,
+        "description" : "Scratching post for cats, helps reduce stress.",
+        "images": "/images/Scrat.jpg"
+    },
+    {
+        "id": 3,
+        "name" : "Whiskas Cat Food",
+        "category" : "food",
+        "price" : 12.99,
+        "stock" : 5,
+        "description" : "Nutritious food for cats.",
+        "images": "/images/Whiskas.jpg"
+    },
+    {
+        "id": 4,
+        "name" : "Dog Leash",
+        "category" : "accessories",
+        "price" : 19.99,
+        "stock" : 8,
+        "description" : "Leash for dogs, helps keep them safe.",
+        "images": "/images/Leash.jpg"
+    },
+    {
+        "id": 5,
+        "name" : "Bedcat Cat Toy",
+        "category" : "toys",
+        "price" : 15.99,
+        "stock" : 10,
+        "description" : "Fun and interactive toy for cats.",
+        "images": "/images/bedcat.jpg"
+    },
+    {
+        "id": 6,
+        "name" : "uniCat Cat Toy",
+        "category" : "uniform",
+        "price" : 15.99,
+        "stock" : 10,
+        "description" : "Fun and interactive toy for cats.",
+        "images": "/images/uniCat.jpg"
+    },
+    {
+        "id": 7,
+        "name" : "uniDog Dog Toy",
+        "category" : "uniform",
+        "price" : 15.99,
+        "stock" : 10,
+        "description" : "Fun and interactive toy for dogs.",
+        "images": "/images/unidog.jpg"
+    },{
+        "id": 8,
+        "name": "Royal Canin Adult Dog Food",
+        "category": "food",
+        "price": 11.49,
+        "stock": 20,
+        "description": "Nutritious food for adult dogs.",
+        "images": "/images/Royal.png"
+    },
+    {
+        "id": 9,
+        "name": "Cat Scratching Post",
+        "category": "toys",
+        "price": 27.49,
+        "stock": 5,
+        "description": "Scratching post for cats, helps reduce stress.",
+        "images": "/images/Scrat.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Whiskas Cat Food",
+        "category": "food",
+        "price": 13.49,
+        "stock": 15,
+        "description": "Nutritious food for cats.",
+        "images": "/images/Whiskas.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Dog Leash",
+        "category": "accessories",
+        "price": 18.99,
+        "stock": 12,
+        "description": "Leash for dogs, helps keep them safe.",
+        "images": "/images/Leash.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Bedcat Cat Toy",
+        "category": "toys",
+        "price": 16.49,
+        "stock": 7,
+        "description": "Fun and interactive toy for cats.",
+        "images": "/images/bedcat.jpg"
+    },
+    {
+        "id": 13,
+        "name": "uniCat Cat Toy",
+        "category": "uniform",
+        "price": 14.99,
+        "stock": 14,
+        "description": "Fun and interactive toy for cats.",
+        "images": "/images/uniCat.jpg"
+    },
+    {
+        "id": 14,
+        "name": "uniDog Dog Toy",
+        "category": "uniform",
+        "price": 17.99,
+        "stock": 6,
+        "description": "Fun and interactive toy for dogs.",
+        "images": "/images/unidog.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Royal Canin Adult Dog Food",
+        "category": "food",
+        "price": 12.29,
+        "stock": 9,
+        "description": "Nutritious food for adult dogs.",
+        "images": "/images/Royal.png"
+    },
+    {
+        "id": 16,
+        "name": "Cat Scratching Post",
+        "category": "toys",
+        "price": 26.59,
+        "stock": 11,
+        "description": "Scratching post for cats, helps reduce stress.",
+        "images": "/images/Scrat.jpg"
+    },
+    {
+        "id": 17,
+        "name": "Whiskas Cat Food",
+        "category": "food",
+        "price": 14.19,
+        "stock": 8,
+        "description": "Nutritious food for cats.",
+        "images": "/images/Whiskas.jpg"
+    },
+    {
+        "id": 18,
+        "name": "Dog Leash",
+        "category": "accessories",
+        "price": 20.49,
+        "stock": 15,
+        "description": "Leash for dogs, helps keep them safe.",
+        "images": "/images/Leash.jpg"
+    },
+    {
+        "id": 19,
+        "name": "Bedcat Cat Toy",
+        "category": "toys",
+        "price": 14.49,
+        "stock": 13,
+        "description": "Fun and interactive toy for cats.",
+        "images": "/images/bedcat.jpg"
+    },
+    {
+        "id": 20,
+        "name": "uniCat Cat Toy",
+        "category": "uniform",
+        "price": 13.79,
+        "stock": 9,
+        "description": "Fun and interactive toy for cats.",
+        "images": "/images/uniCat.jpg"
+    },
+    {
+        "id": 21,
+        "name": "uniDog Dog Toy",
+        "category": "uniform",
+        "price": 18.59,
+        "stock": 18,
+        "description": "Fun and interactive toy for dogs.",
+        "images": "/images/unidog.jpg"
+    }
+]

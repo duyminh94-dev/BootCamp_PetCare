@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "title": "Complex Orthopedic Surgery - Golden Retriever",
+    "date": "2024-12-15",
+    "type": "surgery",
+    "description": "Successful ACL repair surgery on 5-year-old Golden Retriever with post-operative care protocol.",
+    "outcome": "Full recovery after 8 weeks of rehabilitation with improved mobility and pain management."
+  },
+
+  {
+    "id": 2,
+    "title": "Emergency Toxicity Case - Persian Cat",
+    "date": "2024-12-10",
+    "type": "emergency",
+    "description": "Treated Persian cat for chocolate toxicity with immediate gastric lavage and supportive care.",
+    "outcome": "Complete recovery within 48 hours with no lasting effects."
+  },
+
+  {
+    "id": 3,
+    "title": "Preventive Care Program Implementation",
+    "date": "2024-12-01",
+    "type": "preventive",
+    "description": "Developed comprehensive vaccination and wellness program for local animal shelter.",
+    "outcome": "Reduced illness incidents by 35% and improved overall animal health outcomes."
+  }
+]

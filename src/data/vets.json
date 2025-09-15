@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Nguyen Van An",
+    "specialization": "Veterinary Internal Medicine",
+    "images": "/images/vet_man_1.jpg",
+    "contact": "0123-456-789",
+    "email": "an.vet@example.com",
+    "contactInfo": "Phone: 0123-456-789 | Email: an.vet@example.com",
+    "license": "VET-2018-001234",
+    "experience": "8 years of experience in veterinary internal medicine",
+    "education": "DVM from Hanoi University of Agriculture, Specialized training in Internal Medicine",
+    "availableSlots": ["9:00-10:00", "14:00-15:00"],
+    "bio": "Dr. An specializes in diagnosing and treating complex internal medical conditions in small and large animals. He has extensive experience in emergency care and critical patient management."
+  },
+  {
+    "id": 2,
+    "name": "Dr. Tran Thi Binh",
+    "specialization": "Veterinary Surgery",
+    "images": "/images/vet_woman.jpg",
+    "contact": "0987-654-321",
+    "email": "binh.vet@example.com",
+    "contactInfo": "Phone: 0987-654-321 | Email: binh.vet@example.com",
+    "license": "VET-2016-005678",
+    "experience": "10 years of experience in veterinary surgery",
+    "education": "DVM from Ho Chi Minh City University of Agriculture, Advanced Surgical Training in Australia",
+    "availableSlots": ["10:00-11:00", "16:00-17:00"],
+    "bio": "Dr. Binh is a skilled veterinary surgeon with expertise in orthopedic and soft tissue surgeries. She has performed over 2000 successful surgeries and specializes in minimally invasive procedures."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Le Van Cu",
+    "specialization": "Veterinary Dentistry",
+    "images": "/images/vet_man_1.jpg",
+    "contact": "0123-456-789",
+    "email": "cuc.vet@example.com",
+    "contactInfo": "Phone: 0123-456-789 | Email: cuc.vet@example.com",
+    "license": "VET-2019-009876",
+    "experience": "6 years of experience in veterinary dentistry",
+    "education": "DVM from Can Tho University, Dental Specialization Certificate from University of Pennsylvania",
+    "availableSlots": ["11:00-12:00", "17:00-18:00"],
+    "bio": "Dr. Cu is a veterinary dentist focusing on oral health, dental surgeries, and preventive dental care for pets. He uses modern dental equipment and techniques to ensure optimal oral health."
+  },
+  {
+    "id": 4,
+    "name": "Dr. Pham Thi Dao",
+    "specialization": "Veterinary Emergency Medicine",
+    "images": "/images/vet_woman.jpg",
+    "contact": "0901-234-567",
+    "email": "dao.vet@example.com",
+    "contactInfo": "Phone: 0901-234-567 | Email: dao.vet@example.com",
+    "license": "VET-2020-011223",
+    "experience": "5 years of experience in emergency veterinary medicine",
+    "education": "DVM from Thai Nguyen University, Emergency Medicine Certification",
+    "availableSlots": ["8:00-9:00", "13:00-14:00", "19:00-20:00"],
+    "bio": "Dr. Dao specializes in emergency and critical care medicine. She is available for urgent cases and has experience in trauma surgery and intensive care management."
+  },
+  {
+    "id": 5,
+    "name": "Dr. Hoang Van Em",
+    "specialization": "Exotic Animal Medicine",
+    "images": "/images/vet_woman_2.jpg",
+    "contact": "0912-345-678",
+    "email": "em.vet@example.com",
+    "contactInfo": "Phone: 0912-345-678 | Email: em.vet@example.com",
+    "license": "VET-2017-013456",
+    "experience": "9 years of experience in exotic animal care",
+    "education": "DVM from Nong Lam University, Exotic Animal Medicine Specialization",
+    "availableSlots": ["12:00-13:00", "15:00-16:00"],
+    "bio": "Dr. Em specializes in the care of exotic pets including birds, reptiles, and small mammals. He has extensive knowledge in exotic animal nutrition and behavior."
+  }
+]

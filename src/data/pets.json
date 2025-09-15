@@ -1,0 +1,717 @@
+[
+    {
+        "id": 1,
+        "name": "Booby",
+        "type": "dog",
+        "breed": "Labrador Retriever",
+        "age": 3,
+        "sex": "male",
+        "vaccination": [
+            "Rabies",
+            "Parvovirus"
+        ],
+        "note": "Very friendly, loves jogging in the park",
+        "images": "/images/Labrador.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Puppy",
+                "guide": "3 meals per day, high protein"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals per day, medium protein"
+            }
+        ],
+        "videos": "https://youtu.be/IN0fuYMakMQ?si=ldpotI8GG2PDlLHU",
+        "tips": {
+            "health": [
+                "Regular exercise",
+                "Vaccinate regularly",
+                "Balanced diet"
+            ],
+            "training": [
+                "Reward good behavior",
+                "Be consistent with commands",
+                "Socialize with other dogs"
+            ]
+        }
+    },
+    {
+        "id": 2,
+        "name": "Kitty",
+        "type": "cat",
+        "breed": "Persian",
+        "age": 1,
+        "sex": "female",
+        "vaccination": [
+            "FVRCP",
+            "Rabies"
+        ],
+        "note": "Gentle, loves being cuddled",
+        "images": "/images/Persian.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Kitten",
+                "guide": "3–4 meals per day, high protein and fat"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals per day, quality dry/wet food"
+            }
+        ],
+        "videos": "https://www.youtube.com/watch?v=Cpx8DAKtjMk",
+        "tips": {
+            "health": [
+                "Keep litter box clean",
+                "Vaccinate regularly",
+                "Avoid overfeeding"
+            ],
+            "training": [
+                "Use scratching posts",
+                "Reward good behavior",
+                "Be patient with training"
+            ]
+        }
+    },
+    {
+        "id": 3,
+        "name": "Luna",
+        "type": "dog",
+        "breed": "Golden Retriever",
+        "age": "3 months",
+        "sex": "female",
+        "vaccination": [
+            "Rabies"
+        ],
+        "note": "Loves playing fetch",
+        "images": "/images/Golden.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Puppy",
+                "guide": "3 meals per day, high protein"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals per day, medium protein"
+            }
+        ],
+        "videos": "https://www.youtube.com/watch?v=AtQ4w7NM2TY",
+        "tips": {
+            "health": [
+                "Regular exercise",
+                "Vaccinate regularly",
+                "Balanced diet"
+            ],
+            "training": [
+                "Reward good behavior",
+                "Be consistent with commands",
+                "Socialize with other dogs"
+            ]
+        }
+    },
+    {
+        "id": 4,
+        "name": "Max",
+        "type": "cat",
+        "breed": "Siamese",
+        "age": 2,
+        "sex": "male",
+        "vaccination": [
+            "Rabies"
+        ],
+        "note": "Loves being pet",
+        "images": "/images/Siamese.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Kitten",
+                "guide": "3–4 meals per day, high protein and fat"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals per day, quality dry/wet food"
+            }
+        ],
+        "videos": "https://www.youtube.com/watch?v=GzRk0f51bqM",
+        "tips": {
+            "health": [
+                "Keep litter box clean",
+                "Vaccinate regularly",
+                "Avoid overfeeding"
+            ],
+            "training": [
+                "Use scratching posts",
+                "Reward good behavior",
+                "Be patient with training"
+            ]
+        }
+    },
+    {
+        "id": 5,
+        "name": "Bella",
+        "type": "dog",
+        "breed": "Beagle",
+        "age": 4,
+        "sex": "female",
+        "vaccination": [
+            "Rabies",
+            "Parvovirus",
+            "Distemper"
+        ],
+        "note": "Curious and active, loves sniffing trails",
+        "images": "/images/Beagle.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Puppy",
+                "guide": "3 meals/day, high protein"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, balanced nutrition"
+            }
+        ],
+        "videos": "https://www.youtube.com/watch?v=QH2_TGUlwu4",
+        "tips": {
+            "health": [
+                "Plenty of exercise",
+                "Routine vet check-ups"
+            ],
+            "training": [
+                "Positive reinforcement",
+                "Keep on leash outdoors"
+            ]
+        }
+    },
+    {
+        "id": 6,
+        "name": "Charlie",
+        "type": "dog",
+        "breed": "German Shepherd",
+        "age": 5,
+        "sex": "male",
+        "vaccination": [
+            "Rabies",
+            "DHPP"
+        ],
+        "note": "Loyal guard dog, very intelligent",
+        "images": "/images/German.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Puppy",
+                "guide": "3 meals/day, high protein"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, joint supplements recommended"
+            }
+        ],
+        "videos": "https://www.youtube.com/watch?v=ydrkZ5_gmWo",
+        "tips": {
+            "health": [
+                "Hip checks",
+                "Daily activity"
+            ],
+            "training": [
+                "Obedience training",
+                "Consistent commands"
+            ]
+        }
+    },
+    {
+        "id": 7,
+        "name": "Milo",
+        "type": "cat",
+        "breed": "Maine Coon",
+        "age": 2,
+        "sex": "male",
+        "vaccination": [
+            "Rabies",
+            "FVRCP"
+        ],
+        "note": "Gentle giant, very friendly with kids",
+        "images": "/images/Maine.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Kitten",
+                "guide": "4 meals/day, rich protein"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2–3 meals/day, large portions"
+            }
+        ],
+        "videos": "https://www.youtube.com/watch?v=g_LNu6Aaxvk",
+        "tips": {
+            "health": [
+                "Brush fur often",
+                "Prevent obesity"
+            ],
+            "training": [
+                "Provide climbing posts",
+                "Encourage playtime"
+            ]
+        }
+    },
+    {
+        "id": 8,
+        "name": "Coco",
+        "type": "cat",
+        "breed": "Bengal",
+        "age": 1,
+        "sex": "female",
+        "vaccination": [
+            "Rabies",
+            "FVRCP"
+        ],
+        "note": "Active and playful, loves climbing",
+        "images": "/images/meobengal.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Kitten",
+                "guide": "4 meals/day, high protein & fat"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, protein-rich food"
+            }
+        ],
+        "videos": "https://www.youtube.com/watch?v=qOuA6yRKICo",
+        "tips": {
+            "health": [
+                "Lots of playtime",
+                "Vaccination updates"
+            ],
+            "training": [
+                "Interactive toys",
+                "Positive reinforcement"
+            ]
+        }
+    },
+    {
+        "id": 9,
+        "name": "Rocky",
+        "type": "dog",
+        "breed": "Bulldog",
+        "age": 6,
+        "sex": "male",
+        "vaccination": [
+            "Rabies",
+            "Parvovirus"
+        ],
+        "note": "Calm and affectionate, loves lounging",
+        "images": "/images/Bulldog.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Puppy",
+                "guide": "3 meals/day, avoid overfeeding"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, weight management food"
+            }
+        ],
+        "videos": "https://www.youtube.com/watch?v=43b1JeJivCA",
+        "tips": {
+            "health": [
+                "Avoid overheating",
+                "Short walks preferred"
+            ],
+            "training": [
+                "Gentle discipline",
+                "Patience is key"
+            ]
+        }
+    },
+    {
+        "id": 10,
+        "name": "Lily",
+        "type": "cat",
+        "breed": "Ragdoll",
+        "age": 3,
+        "sex": "female",
+        "vaccination": [
+            "Rabies",
+            "FVRCP"
+        ],
+        "note": "Affectionate lap cat",
+        "images": "/images/Ragdoll.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Kitten",
+                "guide": "3–4 meals/day"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, wet + dry mix"
+            }
+        ],
+        "videos": "https://www.youtube.com/watch?v=2NGMYnDVf38",
+        "tips": {
+            "health": [
+                "Regular grooming",
+                "Indoor play"
+            ],
+            "training": [
+                "Reward cuddling",
+                "Encourage gentle play"
+            ]
+        }
+    },
+    {
+        "id": 11,
+        "name": "Ruby",
+        "type": "dog",
+        "breed": "Labrador Retriever",
+        "age": 2,
+        "sex": "female",
+        "vaccination": [
+            "Rabies",
+            "Parvovirus"
+        ],
+        "note": "Friendly Labrador, enjoys swimming and playing fetch",
+        "images": "/images/Labrador.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Puppy",
+                "guide": "3 meals/day, high protein diet"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, balanced with omega-3"
+            }
+        ],
+        "tips": {
+            "health": [
+                "Check ears regularly",
+                "Maintain healthy weight",
+                "Daily walks"
+            ],
+            "training": [
+                "Practice recall commands",
+                "Use rewards generously",
+                "Socialize with children"
+            ]
+        }
+    },
+    {
+        "id": 12,
+        "name": "Mimi",
+        "type": "cat",
+        "breed": "Persian",
+        "age": 3,
+        "sex": "female",
+        "vaccination": [
+            "FVRCP",
+            "Rabies"
+        ],
+        "note": "Calm Persian cat, enjoys sunny spots",
+        "images": "/images/Persian.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Kitten",
+                "guide": "4 small meals/day, protein-rich"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, soft wet food preferred"
+            }
+        ],
+        "tips": {
+            "health": [
+                "Brush coat daily",
+                "Clean tear stains",
+                "Vet check twice a year"
+            ],
+            "training": [
+                "Encourage gentle play",
+                "Reward with treats",
+                "Provide scratching posts"
+            ]
+        }
+    },
+    {
+        "id": 13,
+        "name": "Sunny",
+        "type": "dog",
+        "breed": "Golden Retriever",
+        "age": 5,
+        "sex": "male",
+        "vaccination": [
+            "Rabies"
+        ],
+        "note": "Golden Retriever with lots of energy, loves outdoor games",
+        "images": "/images/Golden.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Puppy",
+                "guide": "3 meals/day, calcium-rich food"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, lean meat and grains"
+            }
+        ],
+        "tips": {
+            "health": [
+                "Brush coat weekly",
+                "Plenty of exercise",
+                "Joint supplements"
+            ],
+            "training": [
+                "Teach fetch early",
+                "Positive reinforcement",
+                "Train for patience"
+            ]
+        }
+    },
+    {
+        "id": 14,
+        "name": "Tommy",
+        "type": "cat",
+        "breed": "Siamese",
+        "age": 1,
+        "sex": "male",
+        "vaccination": [
+            "Rabies"
+        ],
+        "note": "Talkative Siamese, loves interaction with people",
+        "images": "/images/Siamese.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Kitten",
+                "guide": "3–4 meals/day, rich protein"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, premium dry food"
+            }
+        ],
+        "tips": {
+            "health": [
+                "Play daily to avoid stress",
+                "Routine vaccination",
+                "Monitor dental health"
+            ],
+            "training": [
+                "Teach short commands",
+                "Reward when quiet",
+                "Provide puzzle toys"
+            ]
+        }
+    },
+    {
+        "id": 15,
+        "name": "Dolly",
+        "type": "dog",
+        "breed": "Beagle",
+        "age": 2,
+        "sex": "female",
+        "vaccination": [
+            "Rabies",
+            "Parvovirus",
+            "Distemper"
+        ],
+        "note": "Beagle that loves long walks and exploring smells",
+        "images": "/images/Beagle.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Puppy",
+                "guide": "3 meals/day, puppy kibble"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, portion controlled"
+            }
+        ],
+        "tips": {
+            "health": [
+                "Prevent overeating",
+                "Daily walks",
+                "Check ears often"
+            ],
+            "training": [
+                "Use leash consistently",
+                "Reward recall",
+                "Keep play interactive"
+            ]
+        }
+    },
+    {
+        "id": 16,
+        "name": "Rex",
+        "type": "dog",
+        "breed": "German Shepherd",
+        "age": 6,
+        "sex": "male",
+        "vaccination": [
+            "Rabies",
+            "DHPP"
+        ],
+        "note": "Strong and loyal German Shepherd, protective of family",
+        "images": "/images/German.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Puppy",
+                "guide": "3 meals/day, growth formula"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, joint support diet"
+            }
+        ],
+        "tips": {
+            "health": [
+                "Check hips regularly",
+                "Plenty of exercise",
+                "Balanced diet"
+            ],
+            "training": [
+                "Early obedience training",
+                "Reward discipline",
+                "Consistency is key"
+            ]
+        }
+    },
+    {
+        "id": 17,
+        "name": "Leo",
+        "type": "cat",
+        "breed": "Maine Coon",
+        "age": 4,
+        "sex": "male",
+        "vaccination": [
+            "Rabies",
+            "FVRCP"
+        ],
+        "note": "Large Maine Coon, gentle and good with children",
+        "images": "/images/Maine.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Kitten",
+                "guide": "4 meals/day, high protein"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2–3 meals/day, nutrient-dense food"
+            }
+        ],
+        "tips": {
+            "health": [
+                "Brush thick fur often",
+                "Check for obesity",
+                "Regular exercise"
+            ],
+            "training": [
+                "Encourage climbing",
+                "Use toys daily",
+                "Reward calm behavior"
+            ]
+        }
+    },
+    {
+        "id": 18,
+        "name": "Luna",
+        "type": "cat",
+        "breed": "Bengal",
+        "age": 2,
+        "sex": "female",
+        "vaccination": [
+            "Rabies",
+            "FVRCP"
+        ],
+        "note": "Active Bengal, enjoys jumping and climbing",
+        "images": "/images/meobengal.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Kitten",
+                "guide": "4 meals/day, high-energy food"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, protein-rich diet"
+            }
+        ],
+        "tips": {
+            "health": [
+                "Lots of playtime",
+                "Provide tall cat trees",
+                "Vaccination on time"
+            ],
+            "training": [
+                "Interactive play",
+                "Teach boundaries early",
+                "Reward calmness"
+            ]
+        }
+    },
+    {
+        "id": 19,
+        "name": "Buster",
+        "type": "dog",
+        "breed": "Bulldog",
+        "age": 5,
+        "sex": "male",
+        "vaccination": [
+            "Rabies"
+        ],
+        "note": "Bulldog who loves relaxing, calm temperament",
+        "images": "/images/Bulldog.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Puppy",
+                "guide": "3 meals/day, avoid fatty food"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, weight control food"
+            }
+        ],
+        "tips": {
+            "health": [
+                "Avoid overheating",
+                "Vet checks for breathing",
+                "Short walks daily"
+            ],
+            "training": [
+                "Gentle approach",
+                "Reward with affection",
+                "Keep sessions short"
+            ]
+        }
+    },
+    {
+        "id": 20,
+        "name": "Sophie",
+        "type": "cat",
+        "breed": "Ragdoll",
+        "age": 2,
+        "sex": "female",
+        "vaccination": [
+            "Rabies",
+            "FVRCP"
+        ],
+        "note": "Affectionate Ragdoll, enjoys being carried",
+        "images": "/images/Ragdoll.jpg",
+        "feedingGuide": [
+            {
+                "stage": "Kitten",
+                "guide": "3–4 meals/day, soft food"
+            },
+            {
+                "stage": "Adult",
+                "guide": "2 meals/day, wet + dry food mix"
+            }
+        ],
+        "tips": {
+            "health": [
+                "Brush coat weekly",
+                "Check for hairballs",
+                "Indoor playtime"
+            ],
+            "training": [
+                "Encourage lap sitting",
+                "Reward calmness",
+                "Provide safe space"
+            ]
+        }
+    }
+]

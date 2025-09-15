@@ -1,0 +1,379 @@
+/* Shelter Header Styles */
+.shelter-header {
+  background: linear-gradient(135deg, #ffa726 0%, #4c320c 100%);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.shelter-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  animation: shelter-shimmer 3s infinite;
+}
+
+@keyframes shelter-shimmer {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+.shelter-header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.shelter-header-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.shelter-header-logo:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+/* Shelter Navigation - Desktop First */
+.shelter-header-nav {
+  display: flex; /* Hiển thị trên desktop */
+  align-items: center;
+}
+
+.shelter-header-nav-list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2rem;
+}
+
+.shelter-header-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.shelter-header-nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.shelter-header-nav-link i {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}
+
+/* Shelter User Section */
+.shelter-user-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.shelter-user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.shelter-header-user-icon {
+  font-size: 1.2rem;
+}
+
+.shelter-header-user-name {
+  color: white;
+  font-weight: 500;
+}
+
+/* Shelter Logout Button */
+.shelter-logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.shelter-logout-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-1px);
+}
+
+/* Shelter Mobile Menu Button - Ẩn trên desktop */
+.shelter-header-menu-toggle {
+  display: none; /* Ẩn trên desktop */
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  width: 40px;
+  height: 32px;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.shelter-header-menu-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.shelter-header-menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.shelter-header-menu-open span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.shelter-header-menu-open span:nth-child(2) {
+  opacity: 0;
+}
+
+.shelter-header-menu-open span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Shelter Logout Modal */
+.shelter-logout-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.shelter-logout-modal {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  max-width: 400px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.shelter-logout-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 25px;
+  border-bottom: 1px solid #eee;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: white;
+}
+
+.shelter-logout-modal-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.shelter-modal-close-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+  transition: color 0.3s ease;
+}
+
+.shelter-modal-close-btn:hover {
+  color: white;
+}
+
+.shelter-logout-modal-body {
+  padding: 30px 25px;
+  text-align: center;
+}
+
+.shelter-logout-icon {
+  font-size: 3rem;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.shelter-logout-modal-body p {
+  margin: 0 0 10px 0;
+  font-size: 1.1rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.shelter-logout-modal-body small {
+  color: #7f8c8d;
+}
+
+.shelter-logout-modal-actions {
+  display: flex;
+  gap: 12px;
+  padding: 20px 25px;
+  background: #f8f9fa;
+}
+
+.shelter-btn-cancel,
+.shelter-btn-logout {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.shelter-btn-cancel {
+  background: #95a5a6;
+  color: white;
+}
+
+.shelter-btn-cancel:hover {
+  background: #7f8c8d;
+}
+
+.shelter-btn-logout {
+  background: #2563eb;
+  color: white;
+}
+
+.shelter-btn-logout:hover {
+  background: #1d4ed8;
+}
+
+/* MOBILE RESPONSIVE - Chỉ áp dụng cho mobile */
+@media (max-width: 768px) {
+  .shelter-header-container {
+    flex-wrap: wrap;
+  }
+  
+  /* Ẩn menu desktop, chuyển thành mobile menu */
+  .shelter-header-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: rgba(37, 99, 235, 0.98);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    width: 100%;
+  }
+  
+  .shelter-header-nav-open {
+    display: block;
+  }
+  
+  .shelter-header-nav-list {
+    flex-direction: column;
+    gap: 0;
+  }
+  
+  .shelter-header-nav-link {
+    padding: 16px 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    gap: 12px;
+    border-radius: 0;
+  }
+  
+  .shelter-header-nav-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+    padding-left: 32px;
+    transform: none;
+  }
+  
+  .shelter-header-nav-link i {
+    width: 20px;
+    font-size: 16px;
+  }
+  
+  /* Hiển thị menu button trên mobile */
+  .shelter-header-menu-toggle {
+    display: flex;
+  }
+  
+  /* Ẩn text logout trên mobile */
+  .shelter-logout-text {
+    display: none;
+  }
+  
+  .shelter-logout-btn {
+    padding: 10px;
+    min-width: 44px;
+    gap: 0;
+  }
+  
+  .shelter-header-user-name {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .shelter-header-container {
+    padding: 0.75rem;
+  }
+  
+  .shelter-logout-modal {
+    margin: 10px;
+  }
+  
+  .shelter-logout-modal-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,482 @@
+/* Homepage Background */
+.homepage-background {
+    position: relative;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-x: hidden;
+}
+
+.homepage-background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url("../../../public/images/bg.jpg") no-repeat center center;
+    background-size: cover;
+    opacity: 0.3;
+    z-index: 1;
+}
+
+.homepage-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.8) 0%, rgba(118, 75, 162, 0.8) 100%);
+    z-index: 2;
+}
+
+/* Main Container */
+.homepage-container {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    max-width: 1200px;
+    padding: 2rem;
+}
+
+.homepage-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    min-height: 80vh;
+}
+
+/* Logo Section */
+.homepage-logo-section {
+    text-align: center;
+    color: white;
+}
+
+.homepage-logo {
+    margin-bottom: 2rem;
+}
+
+.homepage-logo img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+    transition: transform 0.3s ease;
+}
+
+.homepage-logo img:hover {
+    transform: scale(1.05);
+}
+
+.homepage-branding {
+    text-align: center;
+}
+
+.homepage-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 1rem;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    line-height: 1.2;
+}
+
+.homepage-subtitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #e0e7ff;
+    margin-bottom: 1rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.homepage-tagline {
+    font-size: 1.2rem;
+    color: #fbbf24;
+    font-weight: 600;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Form Container */
+.homepage-form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.homepage-form-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 100%;
+    max-width: 500px;
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.form-header h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+}
+
+.form-header p {
+    color: #6b7280;
+    font-size: 1rem;
+}
+
+/* Form Styles */
+.homepage-form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.input-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: #374151;
+    font-size: 1rem;
+}
+
+.input-label i {
+    color: #667eea;
+    width: 20px;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.form-input {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 1rem;
+    background: white;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-input.error {
+    border-color: #ef4444;
+    background-color: #fef2f2;
+}
+
+.form-input.error:focus {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+/* Role Selection */
+.role-selection-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.role-options {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.role-option {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.role-radio {
+    display: none;
+}
+
+.role-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    background: white;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.role-option:hover .role-card {
+    border-color: #667eea;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+}
+
+.role-option.selected .role-card {
+    border-color: #667eea;
+    background: #f0f4ff;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.role-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: #f3f4f6;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.role-option.selected .role-icon {
+    background: #667eea;
+    color: white;
+}
+
+.role-icon i {
+    font-size: 1.5rem;
+    color: #6b7280;
+}
+
+.role-option.selected .role-icon i {
+    color: white;
+}
+
+.role-info {
+    flex: 1;
+}
+
+.role-info h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.role-info p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+.role-check {
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.role-option.selected .role-check {
+    opacity: 1;
+}
+
+.role-check i {
+    color: #10b981;
+    font-size: 1.5rem;
+}
+
+/* Error Messages */
+.error-message {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #ef4444;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
+.error-message i {
+    font-size: 0.8rem;
+}
+
+/* Submit Button */
+.submit-section {
+    margin-top: 1rem;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.submit-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+.submit-button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.submit-button.loading {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+}
+
+.submit-button.loading:disabled {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    cursor: wait;
+}
+
+/* Features Section */
+.homepage-features {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    color: white;
+    text-align: center;
+}
+
+.feature-item i {
+    font-size: 2.5rem;
+    color: #fbbf24;
+    margin-bottom: 0.5rem;
+}
+
+.feature-item span {
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .homepage-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        text-align: center;
+    }
+    
+    .homepage-title {
+        font-size: 2.5rem;
+    }
+    
+    .homepage-subtitle {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .homepage-container {
+        padding: 1rem;
+    }
+    
+    .homepage-form-card {
+        padding: 2rem;
+    }
+    
+    .homepage-title {
+        font-size: 2rem;
+    }
+    
+    .homepage-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .homepage-tagline {
+        font-size: 1rem;
+    }
+    
+    .homepage-features {
+        gap: 2rem;
+    }
+    
+    .feature-item i {
+        font-size: 2rem;
+    }
+    
+    .feature-item span {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .homepage-form-card {
+        padding: 1.5rem;
+        margin: 0 1rem;
+    }
+    
+    .homepage-title {
+        font-size: 1.8rem;
+    }
+    
+    .role-card {
+        padding: 1rem;
+    }
+    
+    .role-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .role-icon i {
+        font-size: 1.2rem;
+    }
+    
+    .homepage-features {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 375px) {
+    .homepage-container {
+        padding: 0.5rem;
+    }
+    
+    .homepage-title {
+        font-size: 1.5rem;
+    }
+    
+    .form-header h3 {
+        font-size: 1.5rem;
+    }
+    
+    .role-options {
+        gap: 0.75rem;
+    }
+}

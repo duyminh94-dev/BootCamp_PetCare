@@ -1,0 +1,247 @@
+.emergency-page {
+    max-width: 1200px;
+    margin: 120px auto;
+    padding: 10px;
+}
+
+.emergency-page__title {
+    text-align: center;
+    color: tomato;
+    font-size: 42px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.emergency-page__subtitle {
+    text-align: center;
+    color: #fff;
+    opacity: .9;
+    margin-bottom: 20px;
+}
+
+.emergency-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.emergency-cards {
+    background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+    padding: 12px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .15);
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.emergency-card__hero {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.emergency-card__hero img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+.emergency-card__overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #fff;
+    text-align: center;
+    background: radial-gradient(transparent 60%, rgba(0, 0, 0, .35));
+}
+
+.emergency-card__headline {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-shadow: 0 3px 16px rgba(0, 0, 0, .5);
+    margin: 0;
+}
+
+.emergency-card__pin {
+    font-weight: 700;
+    background: rgba(255, 255, 255, .1);
+    padding: 6px 10px;
+    border-radius: 999px;
+    backdrop-filter: blur(2px);
+}
+
+.emergency-card__badge {
+    padding: 10px 20px;
+    border-radius: 30px;
+    background: #fff;
+    color: #e84e3a;
+    font-weight: 800;
+    box-shadow: 0 6px 22px rgba(255, 255, 255, .3);
+}
+
+.emergency-card__body {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 10px;
+}
+
+.emergency-card__name {
+    margin: 0 0 8px 0;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.emergency-card__meta {
+    margin: 3px 0;
+    color: #666;
+}
+
+.emergency-card__btn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 999px;
+    background: #ff6b6b;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 800;
+    box-shadow: 0 8px 20px rgba(255, 107, 107, .35);
+    cursor: pointer;
+}
+
+.emergency-card__btn:hover {
+    background: #ff5a5a;
+}
+
+@media (max-width: 992px) {
+    .emergency-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .emergency-card__hero img {
+        height: 260px;
+    }
+}
+
+/* Detail page styles */
+.emergency-detail {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 10px;
+}
+
+.emergency-detail__hero {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.emergency-detail__hero img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.emergency-detail__body {
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 14px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+}
+
+.emergency-detail__body h2 {
+    margin: 0 0 8px 0;
+    font-weight: 800;
+}
+
+.emergency-detail__actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.emergency-detail__actions .emergency-card__btn {
+    flex: 0 0 auto;
+    width: auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+/* Pets section on detail page */
+.emergency-pets {
+    margin-top: 18px;
+}
+
+.emergency-pets__title {
+    margin: 0 0 10px 0;
+    font-weight: 800;
+}
+
+.emergency-pets__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.emergency-pet {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.08);
+    overflow: hidden;
+}
+
+.emergency-pet__image {
+    width: 100%;
+    height: 160px;
+    overflow: hidden;
+}
+
+.emergency-pet__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.emergency-pet__info {
+    padding: 10px 12px;
+}
+
+.emergency-pet__name {
+    margin: 0 0 6px 0;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.emergency-pet__meta {
+    margin: 2px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+@media (max-width: 992px) {
+    .emergency-page {
+        margin-top: 0;
+    }
+
+    .emergency-pets__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .emergency-pets__grid {
+        grid-template-columns: 1fr;
+    }
+}
