@@ -1,11 +1,11 @@
 import { Outlet } from "react-router-dom";
 import HeaderVet from "./Vets/Layout/HeaderVet";
 import FooterVet from "./Vets/Layout/FooterVet";
-import "../assets/css/vets.css";
+import "../assets/css/MainVet.css";
 
 const VetPage = ({userName}) => {
-    return ( 
-        <>
+    return (
+        <div className="layout-vet">
            <HeaderVet userName={userName}/>
 
             <main className="layout-main">
@@ -13,7 +13,7 @@ const VetPage = ({userName}) => {
             </main>
 
            <FooterVet/>
-        </>
+        </div>
      );
 }
  
